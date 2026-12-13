@@ -1,19 +1,19 @@
 {
-    "version": "0.2.4",
+    "version": "0.2.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/adrianliechti/mola/releases/download/v0.2.4/mola_0.2.4_windows_amd64.tar.gz",
+            "url": "https://github.com/adrianliechti/mola/releases/download/v0.2.5/mola_0.2.5_windows_amd64.tar.gz",
             "bin": [
                 "mola.exe"
             ],
-            "hash": "649f7e3e0ebd00bc6e4a02b632c69d7335410f504f2849c90ffe8a751ba54d83"
+            "hash": "51ab2b66dd365ac9f6399ae4e33086cc659291762ac9c1caa0768ddb119c50bf"
         },
         "arm64": {
-            "url": "https://github.com/adrianliechti/mola/releases/download/v0.2.4/mola_0.2.4_windows_arm64.tar.gz",
+            "url": "https://github.com/adrianliechti/mola/releases/download/v0.2.5/mola_0.2.5_windows_arm64.tar.gz",
             "bin": [
                 "mola.exe"
             ],
-            "hash": "08e7017d5084eefd4edeff5e463be76e6a9f6b14f019897cb5fee50b9504bb30"
+            "hash": "a6a916a0e008579d5bd79feb9e8d175ca2027f3783930d9987dc5618a4258c73"
         }
     }
 }
