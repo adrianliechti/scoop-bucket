@@ -1,19 +1,19 @@
 {
-    "version": "0.2.4",
+    "version": "0.2.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/adrianliechti/timmy/releases/download/v0.2.4/timmy_0.2.4_windows_amd64.tar.gz",
+            "url": "https://github.com/adrianliechti/timmy/releases/download/v0.2.5/timmy_0.2.5_windows_amd64.tar.gz",
             "bin": [
                 "timmy.exe"
             ],
-            "hash": "5d8a9b679f7eb92d5981221032ce6e578d946ddd1ba24c1aee0507d11c899217"
+            "hash": "fd559a2b532e89db77a5c2adadcec3d91a0bf54bb4ba69c81a38cb10a47571eb"
         },
         "arm64": {
-            "url": "https://github.com/adrianliechti/timmy/releases/download/v0.2.4/timmy_0.2.4_windows_arm64.tar.gz",
+            "url": "https://github.com/adrianliechti/timmy/releases/download/v0.2.5/timmy_0.2.5_windows_arm64.tar.gz",
             "bin": [
                 "timmy.exe"
             ],
-            "hash": "a699f91584f1456422f9fd024405f00ba0a779359ff1f0ba0367acb42ed0f664"
+            "hash": "0653d97b4710be482982c6d28904af28d4b923e45452fd69281a72d70a380099"
         }
     }
 }
