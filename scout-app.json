@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Tabbed browser powered by Scout",
   "homepage": "https://github.com/adrianliechti/scout",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/adrianliechti/scout/releases/download/v0.2.0/scout-app_0.2.0_Windows_x86_64.zip",
-      "hash": "0b56ab530a951649a59f66787832eb6bde6732ce7bef7955d6f5b9e235822ef7"
+      "url": "https://github.com/adrianliechti/scout/releases/download/v0.2.1/scout-app_0.2.1_Windows_x86_64.zip",
+      "hash": "0b1e4befa284cb8f9434aba3f5cbe5829d18e4a4f2acdf8bd7ad444aaeff3750"
     }
   },
   "shortcuts": [["Scout.exe", "Scout"]]
