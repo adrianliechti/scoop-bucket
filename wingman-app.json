@@ -1,12 +1,12 @@
 {
-  "version": "0.26.1",
+  "version": "0.26.2",
   "description": "AI-powered coding assistant desktop app",
   "homepage": "https://github.com/adrianliechti/wingman-agent",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/adrianliechti/wingman-agent/releases/download/v0.26.1/wingman-app_0.26.1_Windows_x86_64.zip",
-      "hash": "f78ac895f5de3f4eeaa9e76fa1f04d5a2ac2664523a5a0d86726ba64098f6d65"
+      "url": "https://github.com/adrianliechti/wingman-agent/releases/download/v0.26.2/wingman-app_0.26.2_Windows_x86_64.zip",
+      "hash": "872108d44f11c24dff8a7d062d97bd5d7f58d11995b296f1ebfa893c36d2a8e0"
     }
   },
   "shortcuts": [
