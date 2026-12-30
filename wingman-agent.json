@@ -1,19 +1,19 @@
 {
-    "version": "0.26.2",
+    "version": "0.26.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/adrianliechti/wingman-agent/releases/download/v0.26.2/wingman-agent_0.26.2_windows_amd64.zip",
+            "url": "https://github.com/adrianliechti/wingman-agent/releases/download/v0.26.3/wingman-agent_0.26.3_windows_amd64.zip",
             "bin": [
                 "wingman.exe"
             ],
-            "hash": "e6ff1f4f41a22b8fc35f49bcdde4bbba623c4dec9b2a285ac132ab5fa63caabf"
+            "hash": "e5e87cb0c906c984c4a8a2d36dc0b59176185db4629be8be91bc49968c098066"
         },
         "arm64": {
-            "url": "https://github.com/adrianliechti/wingman-agent/releases/download/v0.26.2/wingman-agent_0.26.2_windows_arm64.zip",
+            "url": "https://github.com/adrianliechti/wingman-agent/releases/download/v0.26.3/wingman-agent_0.26.3_windows_arm64.zip",
             "bin": [
                 "wingman.exe"
             ],
-            "hash": "88bd7115caa4cc9a0a442a0555cd1a3d650f6b2f40bbb639dec238e5607f22fe"
+            "hash": "554ff8288a806ab069638f5ea4d72470220cc70799b53dec63623384439c8ee3"
         }
     }
 }
